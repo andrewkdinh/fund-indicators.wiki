@@ -7,7 +7,7 @@ This project looks at relationships between various factors of mutual funds and 
 
 The program will take a very long while to send requests for each ticker. However, I was able to successfully implement caching of HTTP results, so future runs should take much less time.
 
-Tickers and important messages are color coded and underlined, while http requests are grayed out.
+Tickers and important messages are color-coded and underlined, respectively, while HTTP requests are grayed out.
 
 - Cyan: Tickers
 - Green: Important messages
@@ -48,8 +48,6 @@ This only appears if you choose persistence for the indicator, and it must be lo
 
 Before calculating relationships between indicators and performance, choosing yes here will remove mutual funds with indicator values considered outliers using the most common [method](https://www.wikihow.com/Calculate-Outliers) for doing so.
 
-<!--
 ## Contributing
 
 If you would like to contribute, file an issue, or anything else related to this program, please refer to [CONTRIBUTING.md](https://github.com/andrewkdinh/fund-indicators/blob/master/CONTRIBUTING.md). Please not that there is also a [CODE OF CONDUCT](https://github.com/andrewkdinh/fund-indicators/blob/master/CODE_OF_CONDUCT.md)
--->
