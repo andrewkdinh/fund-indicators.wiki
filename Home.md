@@ -50,4 +50,4 @@ Before calculating relationships between indicators and performance, choosing ye
 
 ## Contributing
 
-If you would like to contribute, file an issue, or anything else related to this program, please refer to [CONTRIBUTING.md](https://github.com/andrewkdinh/fund-indicators/blob/master/CONTRIBUTING.md). Please not that there is also a [CODE OF CONDUCT](https://github.com/andrewkdinh/fund-indicators/blob/master/CODE_OF_CONDUCT.md)
+If you would like to contribute, file an issue, or anything else related to this program, please refer to [CONTRIBUTING.md](https://github.com/andrewkdinh/fund-indicators/blob/master/CONTRIBUTING.md). Please not that there is also a [CODE OF CONDUCT](https://github.com/andrewkdinh/fund-indicators/blob/master/CODE-OF-CONDUCT.md)
