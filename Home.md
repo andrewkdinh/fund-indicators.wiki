@@ -11,6 +11,7 @@ Tickers and important messages are color coded and underlined, while http reques
 
 - Cyan: Tickers
 - Green: Important messages
+- Yellow: When a stock is removed
 - Underlined: Steps in the program
 - Red: Error messages. Only occurs when the program has to exit
 
