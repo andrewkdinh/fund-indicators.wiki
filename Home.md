@@ -1,4 +1,4 @@
-# Fund Indicators
+# fund-indicators
 
 Welcome to the fund-indicators wiki!
 This project looks at relationships between various factors of mutual funds and their performance.
